@@ -1,144 +1,252 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Contact Thinking in Outfits for personal styling and wardrobe guidance.">
-  <title>Contact & Inquiries | Thinking in Outfits</title>
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Thinking in Outfits for personal styling and wardrobe consultations.">
+    <title>Contact | Thinking in Outfits</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-  <header class="hero services-hero">
-    <nav class="navbar" aria-label="Main Navigation">
-      <a href="index.html" class="logo">THINKING IN OUTFITS</a>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="index.html#about">About</a></li>
-        <li><a href="index.html#outfits">Outfit Inspiration</a></li>
-        <li><a href="index.html#alternatives">Affordable Alternatives</a></li>
-        <li><a href="styling-consultations.html">Styling Consultations</a></li>
-        <li><a href="support.html">Style Quiz & Support</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
-      </ul>
-    </nav>
 
-    <div class="hero-content">
-      <p class="eyebrow">YOUR STYLE / YOUR STORY</p>
-      <h1>Let's Connect.</h1>
-      <p class="hero-subtitle">
-        Personal styling begins with getting to know you.
-      </p>
-      <a href="#contact-form" class="button button-light">
-        GET IN TOUCH
-      </a>
-    </div>
-  </header>
+    <!-- Header and Navigation -->
+    <header class="hero services-hero">
 
-  <main>
-    <section class="services-intro container">
-      <p class="eyebrow">THINKING IN OUTFITS</p>
-      <h2>Let's Talk Style.</h2>
-      <p>
-        Whether you're looking to refresh your wardrobe,
-        discover your personal style, or plan an outfit
-        for a special occasion, I'd love to hear from you.
-        Share a little about yourself below.
-      </p>
-    </section>
+        <nav class="navbar" aria-label="Main Navigation">
+            <a href="index.html" class="logo">THINKING IN OUTFITS</a>
 
-    <section class="container" aria-labelledby="form-heading">
-      <h2 id="form-heading">Styling Inquiry Form</h2>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#outfits">Outfit Inspiration</a></li>
+                <li><a href="index.html#alternatives">Affordable Alternatives</a></li>
+                <li><a href="styling-consultations.html">Styling Consultations</a></li>
+                <li><a href="support-services.html">Support</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
 
-      <form id="contact-form" class="styling-form"
-        onsubmit="event.preventDefault(); document.getElementById('form-status').hidden = false;">
-
-        <div class="form-field">
-          <label for="fullname">Full Name *</label>
-          <input type="text" id="fullname" name="fullname"
-            autocomplete="name" minlength="2" maxlength="80"
-            required placeholder="Your full name">
+        <div class="hero-content">
+            <p class="eyebrow">PERSONAL STYLE STARTS HERE</p>
+            <h1>Let's Talk<br>Style.</h1>
+            <p class="hero-subtitle">
+                Have a question or want to work together? I'd love to hear from you.
+            </p>
+            <a href="#contact-form" class="button button-light">
+                GET IN TOUCH
+            </a>
         </div>
 
-        <div class="form-field">
-          <label for="email">Email Address *</label>
-          <input type="email" id="email" name="email"
-            autocomplete="email" required
-            placeholder="you@example.com">
-        </div>
+    </header>
 
-        <div class="form-field">
-          <label for="phone">Phone Number (Optional)</label>
-          <input type="tel" id="phone" name="phone"
-            autocomplete="tel"
-            placeholder="Your phone number">
-        </div>
+    <main>
 
-        <div class="form-field">
-          <label for="service">What are you interested in? *</label>
-          <select id="service" name="service" required>
-            <option value="">Select a service</option>
-            <option value="wardrobe">Wardrobe Review</option>
-            <option value="outfits">Personal Outfit Planning</option>
-            <option value="capsule">Capsule Wardrobe</option>
-            <option value="shopping">Personal Shopping</option>
-            <option value="other">Other Styling Support</option>
-          </select>
-        </div>
+        <!-- Contact Introduction -->
+        <section class="services-intro container">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h2>Let's create something<br>that feels like you.</h2>
+            <p>
+                Whether you're interested in personal styling,
+                creating a capsule wardrobe, or simply have a question,
+                I'd love to hear what you're looking for.
+                Fill out the form below to get started.
+            </p>
+        </section>
 
-        <div class="form-field">
-          <label for="budget">Preferred Styling Budget</label>
-          <select id="budget" name="budget">
-            <option value="">Select your budget</option>
-            <option value="under100">Under $100</option>
-            <option value="100to250">$100–$250</option>
-            <option value="250to500">$250–$500</option>
-            <option value="500plus">$500+</option>
-            <option value="unsure">I'm not sure yet</option>
-          </select>
-        </div>
+        <!-- Contact Form -->
+        <section id="contact-form" class="container contact-form-section">
 
-        <div class="form-field">
-          <label for="message">Tell Me About Your Style Goals *</label>
-          <textarea id="message" name="message" rows="6"
-            minlength="20" maxlength="1500" required
-            placeholder="Tell me what you're looking for, your style preferences, wardrobe challenges, or anything else you'd like me to know."></textarea>
-        </div>
+            <form id="stylingContactForm" class="contact-form" novalidate>
 
-        <button type="submit" class="button button-dark">
-          CHECK MY INQUIRY
-        </button>
-        <p id="form-status" role="status" hidden>
-          Your form passed validation. This class project
-          does not send or store submissions.
+                <div class="form-grid">
+
+                    <div class="form-field">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="firstName"
+                               autocomplete="given-name" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" name="lastName"
+                               autocomplete="family-name" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email"
+                               autocomplete="email" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="phone">Phone Number (Optional)</label>
+                        <input type="tel" id="phone" name="phone"
+                               autocomplete="tel">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="city">City *</label>
+                        <input type="text" id="city" name="city"
+                               autocomplete="address-level2" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="zipCode">ZIP Code *</label>
+                        <input type="text" id="zipCode" name="zipCode"
+                               inputmode="numeric" autocomplete="postal-code"
+                               placeholder="12345" required>
+                    </div>
+
+                </div>
+
+                <div class="form-field">
+                    <label for="service">What Are You Interested In? *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="Wardrobe Review">Wardrobe Review</option>
+                        <option value="Personal Outfit Planning">Personal Outfit Planning</option>
+                        <option value="Capsule Wardrobe">Capsule Wardrobe</option>
+                        <option value="General Inquiry">General Question</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="message">Tell Me a Little About What You're Looking For *</label>
+                    <textarea id="message" name="message" rows="6"
+                              placeholder="Share your styling goals, questions, or anything you'd like me to know."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="button button-dark">
+                    SEND INQUIRY
+                </button>
+
+                <p id="formMessage" class="form-feedback"
+                   role="status" aria-live="polite"></p>
+
+                <p class="form-note">
+                    * Required fields. Once validated, the form will open
+                    a draft in your email app for you to send.
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p class="footer-logo">THINKING IN OUTFITS</p>
+        <p>Fashion inspiration and personal styling by Samantha DeFrancesco.</p>
+
+        <nav aria-label="Footer Navigation">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="styling-consultations.html">Styling Consultations</a>
+            <a href="support-services.html">Support</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <p class="copyright">
+            &copy; 2026 Thinking in Outfits. All rights reserved.
         </p>
-      </form>
-    </section>
+    </footer>
 
-    <aside class="contact-section">
-      <h2>Prefer to Email?</h2>
-      <p>
-        You can also reach out directly with styling questions.
-      </p>
-      <a class="text-link"
-        href="mailto:defrancesco.s@northeastern.edu?subject=Thinking%20in%20Outfits%20Inquiry">
-        EMAIL ME
-      </a>
-    </aside>
-  </main>
+    <!-- JavaScript Contact Form Validation -->
+    <script>
+        const form = document.getElementById("stylingContactForm");
+        const formMessage = document.getElementById("formMessage");
 
-  <footer class="site-footer">
-    <p class="footer-logo">THINKING IN OUTFITS</p>
-    <p>Fashion inspiration and personal styling.</p>
-    <nav aria-label="Footer Navigation">
-      <a href="index.html">Home</a>
-      <a href="styling-consultations.html">Styling Consultations</a>
-      <a href="support.html">Style Quiz & Support</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-    <p class="copyright">
-      &copy; 2026 Thinking in Outfits. All rights reserved.
-    </p>
-  </footer>
+        // Capitalize first letters in names and city
+        function capitalizeWords(text) {
+            return text.trim().toLowerCase().replace(
+                /(^|[\s'-])([a-z])/g,
+                (match, space, letter) => space + letter.toUpperCase()
+            );
+        }
+
+        const capitalizeFields = ["firstName", "lastName", "city"];
+
+        capitalizeFields.forEach(function(id) {
+            const field = document.getElementById(id);
+
+            field.addEventListener("blur", function() {
+                field.value = capitalizeWords(field.value);
+            });
+        });
+
+        // Validate the form when submitted
+        form.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            capitalizeFields.forEach(function(id) {
+                const field = document.getElementById(id);
+                field.value = capitalizeWords(field.value);
+            });
+
+            const firstName = document.getElementById("firstName").value;
+            const lastName = document.getElementById("lastName").value;
+            const city = document.getElementById("city").value;
+            const email = document.getElementById("email").value.trim();
+            const phone = document.getElementById("phone").value.trim();
+            const zipCode = document.getElementById("zipCode").value.trim();
+            const service = document.getElementById("service").value;
+            const message = document.getElementById("message").value.trim();
+
+            formMessage.className = "form-feedback";
+
+            // Check for empty required fields
+            if (!firstName || !lastName || !city || !email ||
+                !zipCode || !service || !message) {
+                formMessage.textContent = "Please complete all required fields.";
+                formMessage.classList.add("error");
+                return;
+            }
+
+            // Validate a 5-digit ZIP or ZIP+4
+            const zipPattern = /^\d{5}(-\d{4})?$/;
+
+            if (!zipPattern.test(zipCode)) {
+                formMessage.textContent = "Please enter a valid ZIP code.";
+                formMessage.classList.add("error");
+                document.getElementById("zipCode").focus();
+                return;
+            }
+
+            // Validate email address format
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!emailPattern.test(email)) {
+                formMessage.textContent = "Please enter a valid email address.";
+                formMessage.classList.add("error");
+                document.getElementById("email").focus();
+                return;
+            }
+
+            // Create an email draft after validation
+            const subject = "Thinking in Outfits - " + service;
+
+            const body =
+                "Name: " + firstName + " " + lastName + "\n" +
+                "Email: " + email + "\n" +
+                "Phone: " + (phone || "Not provided") + "\n" +
+                "City: " + city + "\n" +
+                "ZIP Code: " + zipCode + "\n" +
+                "Service: " + service + "\n\n" +
+                "Message:\n" + message;
+
+            formMessage.textContent =
+                "Your form looks good! Your email app should open with a draft. Please press Send to complete your inquiry.";
+
+            window.location.href =
+                "mailto:defrancesco.s@northeastern.edu?subject=" +
+                encodeURIComponent(subject) +
+                "&body=" + encodeURIComponent(body);
+        });
+    </script>
+
 </body>
 </html>
